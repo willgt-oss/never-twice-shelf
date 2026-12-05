@@ -1,0 +1,15 @@
+{
+  "name": "stale-result-guard",
+  "version": "0.1.0",
+  "description": "Drops the answer of an older async call when a newer one has started.",
+  "license": "Apache-2.0",
+  "author": "WillGT",
+  "type": "module",
+  "main": "src/latestGuard.js",
+  "types": "src/latestGuard.d.ts",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "private": true
+}
