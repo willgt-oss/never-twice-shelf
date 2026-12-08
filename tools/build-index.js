@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 'use strict';
-// Builds the shelf index (format version 2) from the package folders. Plain Node (14.17 and newer), no dependencies.
+// Builds the shelf index (format version 2) from the package folders. Plain Node (22 and newer), no dependencies.
 //   node tools/build-index.js          rewrite each package's files list and index.json
 //   node tools/build-index.js --check  change nothing; exit 1 when a package is invalid or the files are out of date
 const fs = require('fs');

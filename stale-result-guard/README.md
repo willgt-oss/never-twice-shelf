@@ -36,7 +36,7 @@ also makes every in-flight call stale.
 
 ## Test
 
-From this folder (Node 18 or newer to run the tests; the code itself needs nothing newer than Node 14.17):
+From this folder (Node 22 or newer):
 
 ```
 node --test

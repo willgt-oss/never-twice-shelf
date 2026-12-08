@@ -43,10 +43,12 @@ node tools/build-index.js
 node tools/build-index.js --check
 ```
 
-The tools are plain Node, with no dependencies, and run on Node 14.17 or newer. The tests need Node 18 or newer: run `node --test` in this folder.
+The tools are plain Node, with no dependencies, and run on Node 22 or newer. The tests need Node 22 or newer: run `node --test` in this folder.
 
 ## Licence and contributions
 
-This repository is licensed under Apache-2.0 (the `LICENSE` and `NOTICE` files at its root), and every package is Apache-2.0 too. Contributions carry a DCO sign-off (`git commit -s`); see the repository's contribution guide.
+This repository is licensed under Apache-2.0 (the `LICENSE` and `NOTICE` files at its root), and every package is Apache-2.0 too.
 
-To add a package, open a pull request to this repository: add your package folder `<id>/`, run `node tools/validate-package.js <id>` and `node tools/build-index.js` (which updates `index.json`), and sign off every commit. A package from an outside author reaches the index only through a pull request that a maintainer merges. WillGT maintains the starter package.
+This repository is published from a private source, and pull requests are not merged for now. To propose a package, open an issue at <https://github.com/willgt-oss/never-twice-shelf/issues> and describe it (attach or link the folder that `/never-twice:prepare` built). A person reviews it. If it is accepted, WillGT adds the package folder `<id>/` to the source, runs `node tools/validate-package.js <id>` and `node tools/build-index.js` (which updates `index.json`), credits the author by name if the author agrees, and publishes it in the next release.
+
+Code or text that you provide is used under the Developer Certificate of Origin 1.1 and Apache-2.0: say in the issue that you license it under Apache-2.0 and add a line `Signed-off-by: Your Name <your email>` under the text you provide. WillGT then includes it in a commit that WillGT signs off. WillGT maintains the starter package.

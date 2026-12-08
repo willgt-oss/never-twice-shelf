@@ -1,5 +1,5 @@
 'use strict';
-// Shared by the package validator and the index builder. Plain Node (14.17 and newer), no dependencies.
+// Shared by the package validator and the index builder. Plain Node (22 and newer), no dependencies.
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');

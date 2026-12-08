@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 'use strict';
-// The package validator of the free shelf. Plain Node (14.17 and newer), no dependencies.
+// The package validator of the free shelf. Plain Node (22 and newer), no dependencies.
 //   node tools/validate-package.js <package folder> [...]      exit 0 when every package is valid, 1 otherwise
 // A valid package folder holds SPEC.md (with an Interface section), ac.feature, shelf-entry.json and LICENSE,
 // and optionally ONE folder reference/. Its index row must be complete and true to the files.
